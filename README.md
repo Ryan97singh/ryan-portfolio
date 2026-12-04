@@ -54,9 +54,8 @@ rm portfolio.built.html
 
 ## Deploy
 
-```bash
-npm run build && vercel deploy --prod --yes
-```
+The Vercel project is connected to this repo: every push to `main` deploys to production automatically, and pull requests get preview links.
+Manual deploy (if ever needed): `npm run build && vercel deploy --prod --yes`.
 
 ## Accessibility
 
