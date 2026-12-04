@@ -1,0 +1,215 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Ryan Singh - Web & Mobile App Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: Inter, sans-serif; color: #e5e7f0; background: #07070c; font-size: 10.5pt; line-height: 1.45; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; padding: 16mm 15mm; page-break-after: always; background: #07070c; }
+.page:last-child { page-break-after: auto; }
+.grid { position: absolute; inset: 0; background-image: linear-gradient(to right,#ffffff08 1px,transparent 1px),linear-gradient(to bottom,#ffffff08 1px,transparent 1px); background-size: 12mm 12mm; }
+.glow { position: absolute; inset: 0; background: radial-gradient(90mm 70mm at 80% 22%, #8b5cf640, transparent), radial-gradient(80mm 60mm at 95% 45%, #22d3ee2a, transparent); }
+.rel { position: relative; }
+.display { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.5px; color: #fff; }
+.g { color: #8fa8ff; }
+.kicker { font-size: 8pt; letter-spacing: 2.5px; text-transform: uppercase; color: #67e8f9; font-weight: 600; }
+.muted { color: #a1a1b5; }
+a { color: inherit; text-decoration: none; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.brand { display: flex; gap: 3mm; align-items: center; font-family: 'Space Grotesk'; font-size: 13pt; color: #fff; font-weight: 600; }
+.brand img { width: 9mm; height: 9mm; }
+.pill { display: inline-flex; gap: 2mm; align-items: center; border: 1px solid #ffffff22; border-radius: 99px; padding: 1.5mm 3.5mm; font-size: 8.5pt; color: #cbd5e1; }
+.dot { width: 2mm; height: 2mm; border-radius: 50%; background: #34d399; }
+.glass { background: linear-gradient(180deg,#ffffff0d,#ffffff05); border: 1px solid #ffffff14; border-radius: 4mm; }
+/* devices */
+.laptop { border: 1.5px solid #ffffff26; border-radius: 3mm; background: #0c0c14; padding: 1.8mm; }
+.laptop .scr { aspect-ratio: 16/10; overflow: hidden; border-radius: 1.2mm; background: #fff; }
+.base { height: 2.6mm; margin: 0 -5%; border-radius: 0 0 3mm 3mm; background: linear-gradient(#2a2a38,#14141c); }
+.phone { border: 1.5px solid #ffffff33; border-radius: 5mm; background: #0c0c14; padding: 1.4mm; }
+.phone .scr { aspect-ratio: 9/19.5; overflow: hidden; border-radius: 3.8mm; background: #fff; }
+.scr img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+/* page 1 */
+h1 { font-size: 40pt; line-height: 1.02; margin-top: 7mm; }
+.hero-dev { position: relative; margin: 12mm 0 0 8mm; height: 92mm; }
+.hero-dev .laptop { position: absolute; left: 0; top: 0; width: 132mm; box-shadow: 0 10mm 30mm -8mm #8b5cf6aa; }
+.hero-dev .phone { position: absolute; right: 4mm; top: 22mm; width: 36mm; box-shadow: 0 10mm 25mm -6mm #22d3eeaa; }
+.services { display: grid; grid-template-columns: repeat(4,1fr); gap: 3.5mm; margin-top: 8mm; }
+.services .glass { padding: 4mm; }
+.services h3 { font-size: 11pt; margin-bottom: 1.5mm; }
+.services p { font-size: 8.5pt; color: #a1a1b5; line-height: 1.4; }
+.stats { display: grid; grid-template-columns: repeat(4,1fr); margin-top: 7mm; text-align: center; border-top: 1px solid #1f1f2e; border-bottom: 1px solid #1f1f2e; padding: 4mm 0; }
+.stats b { display: block; font-family: 'Space Grotesk'; font-size: 22pt; }
+.stats span { font-size: 8pt; color: #a1a1b5; }
+.contact-row { position: absolute; left: 15mm; right: 15mm; bottom: 13mm; display: flex; justify-content: space-between; font-size: 9pt; color: #cbd5e1; }
+/* page 2 */
+.proj { display: grid; grid-template-columns: 78mm 1fr; gap: 7mm; align-items: center; padding: 5mm 0; border-bottom: 1px solid #1f1f2e; }
+.proj:last-child { border-bottom: 0; }
+.pdev { position: relative; height: 52mm; }
+.pdev .laptop { position: absolute; left: 0; top: 2mm; width: 68mm; }
+.pdev .phone { position: absolute; right: 0; bottom: 0; width: 19mm; }
+.proj h3 { font-size: 15pt; }
+.tags { display: flex; gap: 1.5mm; margin-bottom: 1.5mm; }
+.tag { font-size: 7.5pt; font-weight: 600; padding: 0.8mm 2.5mm; border-radius: 99px; color: #07070c; }
+.live { font-size: 7.5pt; padding: 0.8mm 2.5mm; border-radius: 99px; color: #6ee7b7; border: 1px solid #34d39955; }
+.role { font-size: 8.5pt; color: #67e8f9; margin: 0.5mm 0 1.5mm; }
+.proj p { font-size: 9pt; color: #a1a1b5; }
+.stack { margin-top: 2mm; font-size: 8pt; color: #cbd5e1; }
+.link { display: inline-block; margin-top: 2mm; font-size: 9pt; font-weight: 600; color: #fff; border-bottom: 1px solid #8b5cf6; }
+/* page 3 */
+.steps { display: grid; grid-template-columns: repeat(4,1fr); gap: 4mm; margin-top: 6mm; }
+.steps .glass { padding: 4.5mm; }
+.num { width: 8mm; height: 8mm; border-radius: 50%; border: 1px solid #8b5cf6; display: grid; place-items: center; font-family: 'Space Grotesk'; color: #a5f3fc; font-size: 10pt; margin-bottom: 3mm; }
+.steps h3 { font-size: 11.5pt; margin-bottom: 1.5mm; }
+.steps p { font-size: 8.5pt; color: #a1a1b5; }
+.chips { display: flex; flex-wrap: wrap; gap: 2mm; margin-top: 5mm; }
+.chip { font-size: 8.5pt; padding: 1.5mm 3.5mm; border-radius: 99px; border: 1px solid #ffffff1f; color: #cbd5e1; }
+.why { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; margin-top: 5mm; font-size: 9.5pt; }
+.why div::before { content: '✓  '; color: #22d3ee; font-weight: 700; }
+.cta { margin-top: 10mm; padding: 9mm; display: grid; grid-template-columns: 1fr auto auto; gap: 7mm; align-items: center; background: linear-gradient(120deg,#8b5cf633,#22d3ee22); border: 1px solid #8b5cf666; border-radius: 6mm; }
+.cta h2 { font-size: 24pt; line-height: 1.05; }
+.qr { text-align: center; font-size: 7.5pt; color: #cbd5e1; }
+.qr .box { width: 30mm; height: 30mm; background: #fff; border-radius: 2.5mm; padding: 1.5mm; margin-bottom: 1.5mm; }
+.qr svg { width: 100%; height: 100%; }
+.clist { margin-top: 4mm; font-size: 10pt; line-height: 1.9; }
+.clist b { color: #fff; display: inline-block; width: 22mm; font-weight: 600; }
+.foot { position: absolute; left: 15mm; right: 15mm; bottom: 10mm; display: flex; justify-content: space-between; font-size: 8pt; color: #6b6b80; }
+</style></head><body>
+
+<!-- PAGE 1 -->
+<section class="page">
+  <div class="grid"></div><div class="glow"></div>
+  <div class="rel">
+    <div class="top">
+      <div class="brand"><img src="../public/favicon.svg"> Ryan Singh</div>
+      <div class="pill"><span class="dot"></span>Available for freelance projects</div>
+    </div>
+    <h1 class="display">I build <span class="g">web &amp; mobile apps</span><br>people love to use.</h1>
+    <p class="muted" style="margin-top:5mm;font-size:11.5pt;max-width:150mm">Freelance full-stack developer with 7+ years of experience. I design, build and launch web apps, iOS &amp; Android apps and AI features, from first idea to app store.</p>
+
+    <div class="hero-dev">
+      <div class="laptop"><div class="scr"><img src="../public/shots/fitness-web.jpg"></div></div>
+      <div class="base" style="position:absolute;left:0;top:84mm;width:132mm;margin:0"></div>
+      <div class="phone"><div class="scr"><img src="../public/shots/helpdesk-mob.jpg"></div></div>
+    </div>
+
+    <div class="kicker" style="margin-top:6mm">What I do</div>
+    <div class="services">
+      <div class="glass"><h3 class="display">Web apps &amp; SaaS</h3><p>Dashboards, portals, booking systems and SaaS products. Fast, secure, easy to use.</p></div>
+      <div class="glass"><h3 class="display">Mobile apps</h3><p>iOS &amp; Android from one React Native codebase, released to both stores.</p></div>
+      <div class="glass"><h3 class="display">AI features</h3><p>Chatbots on your own documents, AI agents and automations.</p></div>
+      <div class="glass"><h3 class="display">MVP in weeks</h3><p>Idea to a working product you can show users and investors.</p></div>
+    </div>
+    <div class="stats">
+      <div><b class="g">7+</b><span>years building software</span></div>
+      <div><b class="g">15+</b><span>production releases</span></div>
+      <div><b class="g">4</b><span>live products to try</span></div>
+      <div><b class="g">3</b><span>platforms: web, iOS, Android</span></div>
+    </div>
+  </div>
+  <div class="contact-row">
+    <a href="https://ryan-singh-dev.vercel.app">ryan-singh-dev.vercel.app</a>
+    <a href="https://wa.me/917058967261">WhatsApp +91 70589 67261</a>
+    <a href="mailto:ryan97singh@gmail.com">ryan97singh@gmail.com</a>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="grid"></div>
+  <div class="rel">
+    <div class="kicker">Selected work</div>
+    <h2 class="display" style="font-size:24pt;margin:1.5mm 0 2mm">Real products. <span class="g">Live</span> right now.</h2>
+    <p class="muted" style="font-size:9.5pt">Every project below is live. Click a link (or open it on your phone) to try it.</p>
+
+    <div class="proj">
+      <div class="pdev"><div class="laptop"><div class="scr"><img src="../public/shots/fitness-web.jpg"></div></div><div class="phone"><div class="scr"><img src="../public/shots/fitness-mob.jpg"></div></div></div>
+      <div>
+        <div class="tags"><span class="tag" style="background:#f97316">Web app · Client portal</span><span class="live">● Live</span></div>
+        <h3 class="display">Fitness Coaching CRM</h3>
+        <div class="role">Designed &amp; built end to end</div>
+        <p>A complete platform for an online fitness coach: marketing site, client portal, check-ins and progress tracking, with messaging over WhatsApp and Instagram.</p>
+        <div class="stack">Next.js · TypeScript · PostgreSQL · Drizzle</div>
+        <a class="link" href="https://fitness-coaching-crm.vercel.app">fitness-coaching-crm.vercel.app ↗</a>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="pdev"><div class="laptop"><div class="scr"><img src="../public/shots/helpdesk-web.jpg"></div></div><div class="phone"><div class="scr"><img src="../public/shots/helpdesk-mob.jpg"></div></div></div>
+      <div>
+        <div class="tags"><span class="tag" style="background:#818cf8">AI web app · Responsive</span><span class="live">● Live</span></div>
+        <h3 class="display">HelpdeskIQ</h3>
+        <div class="role">Designed &amp; built end to end</div>
+        <p>An AI helpdesk: employees ask questions and get answers from company policies with sources; new tickets are categorised and prioritised by AI in seconds.</p>
+        <div class="stack">React · FastAPI · PostgreSQL · LLMs</div>
+        <a class="link" href="https://helpdesk-iq.vercel.app">helpdesk-iq.vercel.app ↗</a>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="pdev"><div class="laptop"><div class="scr"><img src="../public/shots/reviewdale-web.jpg"></div></div><div class="phone"><div class="scr"><img src="../public/shots/reviewdale-mob.jpg"></div></div></div>
+      <div>
+        <div class="tags"><span class="tag" style="background:#38bdf8">Web + mobile app · AI</span><span class="live">● Live</span></div>
+        <h3 class="display">ReviewDale</h3>
+        <div class="role">Senior Product Engineer</div>
+        <p>An AI shopping advisor. I led the move of the web app to Next.js for speed and SEO, and shipped the company's first mobile app with React Native.</p>
+        <div class="stack">Next.js · React Native · Expo · FastAPI</div>
+        <a class="link" href="https://www.reviewdale.com">reviewdale.com ↗</a>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="pdev"><div class="laptop"><div class="scr"><img src="../public/shots/hirekulam-web.jpg"></div></div><div class="phone"><div class="scr"><img src="../public/shots/hirekulam-mob.jpg"></div></div></div>
+      <div>
+        <div class="tags"><span class="tag" style="background:#a3e635">Platform · Founder</span><span class="live">● Live</span></div>
+        <h3 class="display">Hirekulam</h3>
+        <div class="role">Founder &amp; product engineer</div>
+        <p>A career platform connecting universities, employers and students, with AI course recommendations, interview prep, quizzes and certificates. 100+ registered users.</p>
+        <div class="stack">React · Node.js · AI</div>
+        <a class="link" href="https://www.hirekulam.com">hirekulam.com ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <div class="grid"></div><div class="glow" style="opacity:.7"></div>
+  <div class="rel">
+    <div class="kicker">How we work</div>
+    <h2 class="display" style="font-size:24pt;margin-top:1.5mm">From idea to launch in <span class="g">4 steps</span>.</h2>
+    <div class="steps">
+      <div class="glass"><div class="num">1</div><h3 class="display">Discover</h3><p>A free call to understand your goal, users and budget. You get a clear scope and timeline.</p></div>
+      <div class="glass"><div class="num">2</div><h3 class="display">Design</h3><p>Screens and flows you can click through before any code is written.</p></div>
+      <div class="glass"><div class="num">3</div><h3 class="display">Build</h3><p>Short sprints with a live preview link and a demo every week.</p></div>
+      <div class="glass"><div class="num">4</div><h3 class="display">Launch &amp; support</h3><p>Deploy to web and app stores, then fixes and new features as you grow.</p></div>
+    </div>
+
+    <div class="kicker" style="margin-top:10mm">Why work with me</div>
+    <div class="why">
+      <div>One developer for design, web, mobile, back end and AI</div>
+      <div>Weekly demos and a live preview link</div>
+      <div>Clean, documented code you own</div>
+      <div>Reply within 24 hours</div>
+      <div>7+ years shipping production software</div>
+      <div>Clients in India and worldwide</div>
+    </div>
+
+    <div class="kicker" style="margin-top:10mm">Tech I use</div>
+    <div class="chips">
+      <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Python · FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Tailwind CSS</span><span class="chip">OpenAI · Claude · Gemini</span><span class="chip">AI agents &amp; RAG</span><span class="chip">Vercel · AWS · Docker</span>
+    </div>
+
+    <div class="cta">
+      <div>
+        <div class="kicker">Get a free quote</div>
+        <h2 class="display" style="margin-top:2mm">Let's build<br>your <span class="g">app</span>.</h2>
+        <div class="clist">
+          <div><b>WhatsApp</b><a href="https://wa.me/917058967261">+91 70589 67261</a></div>
+          <div><b>Email</b><a href="mailto:ryan97singh@gmail.com">ryan97singh@gmail.com</a></div>
+          <div><b>Portfolio</b><a href="https://ryan-singh-dev.vercel.app">ryan-singh-dev.vercel.app</a></div>
+        </div>
+      </div>
+      <a class="qr" href="https://ryan-singh-dev.vercel.app"><div class="box">{{QR_SITE}}</div>Scan for portfolio</a>
+      <a class="qr" href="https://wa.me/917058967261"><div class="box">{{QR_WA}}</div>Scan to WhatsApp</a>
+    </div>
+  </div>
+  <div class="foot"><span>Ryan Singh · Web &amp; Mobile Apps · Noida, India</span><span>ryan-singh-dev.vercel.app</span></div>
+</section>
+</body></html>
